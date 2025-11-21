@@ -1,0 +1,1053 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html{
+ scroll-behavior: smooth;
+}
+body{
+    background-image: radial-gradient(circle at right,rgb(70, 70, 70)5% , rgb(0, 0, 0));
+    color: white;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    position: fixed;
+    animation: slideInBounce 1s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(8px); 
+    z-index: 1000;
+}
+nav ul{
+    height: 50px;
+    width: 80%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+    border-radius: 50px;
+   
+}
+nav ul button{
+    height: 30px;
+    width: 100px;
+    border-radius: 50px;
+    border-style: none;
+    background-color: green;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+button:hover {
+    color: black;
+    cursor: pointer;
+    box-shadow: 0 0 8px #00ff00;
+}
+nav ul a{
+    text-decoration: none;
+     color: white;
+     transform: translateY(20px);
+    animation: fadeSlideInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    font-style: bold;
+}
+
+nav ul li a:nth-child(1) {
+  animation-delay: 0.5s;
+}
+nav ul li a:nth-child(2) {
+  animation-delay: 0.7s;
+}
+nav ul li a:nth-child(3) {
+  animation-delay: 0.9s;
+}
+nav ul li a:nth-child(4) {
+  animation-delay: 1.1s;
+}
+@keyframes slideInBounce {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  60% {
+    transform: translateX(-10%);
+    opacity: 1;
+  }
+  80% {
+    transform: translateX(5%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeSlideInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+#homepage {
+    position: relative;
+    height: 41vw;
+    padding: 70px;
+    background: linear-gradient(to bottom,rgb(0, 26, 0) , rgb(0, 0, 0)99%);
+}
+.anurag{
+  margin-top: 50px;
+  height: 26vw;
+  width: 90%;
+  font-size: 70px;
+  animation: fadeSlideIn 3s ease forwards;
+}
+.workbox{
+    display: flex;
+  justify-content: space-between;
+  height: 15vw;
+  width: 100%;
+
+}
+.work{
+  margin-top: 30px;
+  height: 10vw;
+  width: 70%;
+  font-size: 30px;
+  display: flex;
+  animation: fadeSlideIn 3s ease forwards;
+}
+.icon{
+  height: 15vw;
+  width: 20%;
+  display: flex;
+  justify-content: end;
+  align-items: end;
+}
+.icon img{
+  height: 50px;
+  width: 50px;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+#aboutmepage{
+    height: 36vw;
+    width: auto;
+    padding: 70px;
+    padding-top: 50px;
+}
+span{
+  color: green;
+}
+.main{
+    height: 35vw;
+    width: auto;
+    display: flex;
+    align-items: center;
+}
+.pic{
+    height:30vw ;
+    width: 30vw;
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    background-color: grey;
+    border-radius: 50%;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    object-fit: contain;
+    position: relative;
+    z-index: 1;
+}
+.pic::before {
+  content: '';
+  position: absolute;
+  margin: auto;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: transparent;
+  border: 3px solid transparent;
+  border-top: 3px solid #00ff00;
+  border-right: 3px solid #00ff00c4;
+  filter: drop-shadow(0 0 8px #00ff00);
+  animation: spin 2.5s linear infinite;
+  z-index: -1;
+  filter: drop-shadow(0 0 6px #00ff00) drop-shadow(0 0 20px #00ff00);
+  pointer-events: none;
+}
+.bio, .headline, .p, .uiuxthinking, .programming, .webtech {
+    animation: fadeSlideIn 3s ease forwards;
+    opacity: 1;
+}
+.bio{
+    height: 35vw;
+    width: 65%;
+}
+
+.headline{
+  height: 15vw;
+  width: auto;
+  padding-left: 60px;
+  font-size: 60px;
+  color: green;
+}
+
+.p{
+  height: 12vw;
+  width: auto;
+  font-size: 25px;
+  padding-left: 60px;
+  padding-top: 30px;
+}
+
+.uiuxthinking{
+  height: 4vw;
+  width: auto;
+  font-size: 25px;
+  margin-left: 60px;
+  align-items: center;
+  display: flex;
+  border-top:1px solid green ;
+  border-bottom:1px solid green ;
+  
+}
+
+.programming{
+  height: 4vw;
+  width: auto;
+  font-size: 25px;
+  margin-left: 60px;
+  align-items: center;
+  display: flex;
+  
+}
+
+.webtech{
+  height: 4vw;
+  width: auto;
+  font-size: 25px;
+  margin-left: 60px;
+  align-items: center;
+  display: flex;
+  border-top:1px solid green ;
+  border-bottom:1px solid green ;
+  
+}
+.pic img{
+  height:41vw ;
+  width: 33vw;
+  border-radius: 55%;
+  object-fit: cover;
+  display: block;
+  z-index: 2;
+  position: relative;
+  transition: filter 0.5s ease-in-out;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes pulseText {
+  0%, 100% {
+    color: green;
+    text-shadow: 0 0 5px #00ff00;
+  }
+  50% {
+    color: #00ff00cc;
+    text-shadow: 0 0 15px #00ff00cc;
+  }
+}
+@keyframes slideColorShift {
+  0% {
+    color: green;
+    transform: translateX(0);
+  }
+  50% {
+    color: #00ff00cc;
+    transform: translateX(10px);
+  }
+  100% {
+    color: green;
+    transform: translateX(0);
+  }
+}
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.3;
+  }
+}
+#educationqualificationpage{
+    height: 31vw;
+    width: auto;
+    padding: 70px;
+    padding-top: 60px;
+ }
+ .whole{
+    border: 2px solid rgba(43, 42, 42, 0.774);
+    padding: 10px;
+    background-color: rgb(31, 31, 31);
+    border-radius: 10px;
+ }
+.education b{
+  height:4vw ;
+  width: 30vw;
+  font-size: 50px;
+  color: green;
+}
+.educationbox{
+  height: 33vw;
+  width: auto;
+  margin-top: 10px;
+}
+.class10box{
+  height: 8vw;
+  width: auto;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid green;
+}
+.class10{
+  font-size: 25px;
+  width: 30%;
+}
+.about10class{
+  font-size: 20px;
+  width: 70%;
+}
+.class12box{
+  height: 8vw;
+  width: auto;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid green;
+}
+.class12{
+  font-size: 25px;
+  width: 30%;
+}
+.aboutclass12{
+  font-size: 20px;
+  width: 70%;
+}
+.graduationbox{
+  height: 9vw;
+  width: auto;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid green;
+}
+.graduation{
+  font-size: 25px;
+  width: 30%;
+}
+.aboutgraduation{
+  font-size: 20px;
+  width: 70%;
+}
+.postgraduationbox{
+  height: 8vw;
+  width: auto;
+  display: flex;
+  align-items: center;
+}
+.postgraduation{
+  font-size: 25px;
+  width: 30%;
+}
+.aboutpostgraduation{
+  font-size: 20px;
+  width: 70%;
+}
+#skillspage{
+    height: 31vw;
+    width: auto;
+    padding: 70px;
+    padding-top: 60px ;
+}
+.title{
+  color: green;
+  font-size: 50px;
+}
+.skillsbox{
+  height: 30vw;
+  width: 90vw;
+  display: flex;
+  margin-top: 30px;
+  justify-content: center;
+  align-items: center;
+}
+.skillsmain{
+  height: 28vw;
+  width: 50%;
+}
+.softandhard{
+  height: 9vw;
+  width: 90%;
+  font-size: 20px;
+}
+.softandhardbox{
+  height: 19vw;
+  width: auto;
+  display: flex;
+  justify-content: center;
+}
+.soft{
+  height:19vw ;
+  width: 50%;
+}
+.hard{
+  height:19vw ;
+  width: 50%;
+}
+.softskills{
+  height:3vw;
+  width: auto;
+  margin-top: 10px;
+  padding-left: 20px;
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+  color: green;
+}
+.list{
+  font-size: 20px;
+  margin: 0;
+  padding-left: 20px;
+}
+.hardskills{
+   height:3vw;
+  width: auto;
+  margin-top: 10px;
+  padding-left: 20px;
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+  color: green;
+}
+.skillsmain{
+  height: 28vw;
+  width: 50%;
+}
+.tools{
+  height: 28vw;
+  width: 50%;
+  border-left: 1px solid green;
+  justify-content: end;
+}
+.softandhard{
+  height: 9vw;
+  width: 90%;
+  font-size: 20px;
+}
+.softandhardbox{
+  height: 19vw;
+  width: auto;
+  display: flex;
+  justify-content: center;
+}
+.soft{
+  height:19vw ;
+  width: 50%;
+}
+.hard{
+  height:19vw ;
+  width: 50%;
+}
+.softskills{
+  height:3vw;
+  width: auto;
+  margin-top: 10px;
+  padding-left: 20px;
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+  color: green;
+}
+.list{
+  font-size: 20px;
+  margin: 0;
+  padding-left: 20px;
+}
+.list li{
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.hardskills{
+   height:3vw;
+  width: auto;
+  margin-top: 10px;
+  padding-left: 20px;
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+  color: green;
+}
+.designtools{
+  height: 10vw;
+  width: auto;
+  margin-left: 30px;
+  font-size: 50px;
+  color: green;
+}
+.figmaandcanva{
+  height: 5vw;
+  width: 20vw;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 60px;
+}
+.figmaandcanva img{
+  height: 5vw;
+  width: 5vw;
+}
+.editing{
+  height: 6vw;
+  width: 80%;
+  margin-left:30px ;
+  font-size: 18px;
+  margin-top: 15px;
+}
+.editingtools{
+  height: 5vw;
+  width: 20vw;
+  margin-left: 60px;
+  display: flex;
+  justify-content: space-between;
+}
+.editingtools img{
+  height: 5vw;
+  width: 5vw;
+}
+.offer{
+  height: 4vw;
+  width: 50vw;
+  font-size: 30px;
+  margin-top: 20px;
+}
+.offerbox{
+  height: 20vw;
+  width: auto;
+  background-color: black;
+}
+#contactmepage{
+  height: 40vw;
+  width: auto;
+  padding: 70px;
+  padding-top: 60px;
+}
+.contactme{
+  color: green;
+  font-size: 50px;
+}
+ .container{
+  height: 40vw;
+  width: auto;
+  margin-left: 130px;
+  margin-right: 200px;
+  margin-top: 30px;
+  overflow: visible;
+  position: relative;
+ }
+ .back-box{
+  height: 40vw;
+  width: 90%;
+  background-color: rgba(81, 80, 80, 0.516);
+  position: absolute;
+  margin-bottom: 30px;
+  z-index: 1;
+ }
+ .front-box{
+  height: 35vw;
+  width: 40%;
+  margin: 30px;
+  background-color: rgb(76, 76, 76);
+  position: absolute;
+  margin-left: 550px;
+  z-index: 2;
+ }
+ .contactus{
+  height: 5vw;
+  width: auto;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  color: black;
+ }
+ .getintouch{
+  height: 6vw;
+  width: 70%;
+  font-size: 80px;
+  margin-top: 30px;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+ .line{
+  height: 5vw;
+  width: 60%;
+  font-size: 30px;
+  margin-left: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+ .name{
+  height: 3vw;
+  font-size: 15px;
+  width: 20vw;
+  margin-top: 30px;
+  margin-left: 30px;
+ }
+ .email{
+  height: 3vw;
+  font-size: 15px;
+  width: 20vw;
+  margin-top: 20px;
+  margin-left: 30px;
+ }
+.yoursemail{
+  height: 3vw;
+  width: 30%;
+}
+.message{
+  height: 6vw;
+  font-size: 15px;
+  width: 20vw;
+  margin-top: 20px;
+  margin-left: 30px;
+}
+
+.contactbutton {
+  height: 4vw;
+  width: 15vw;
+  background-color: rgb(76, 76, 76);
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 30px;
+  margin-left: 180px;
+  transition: all 0.3s ease;
+  z-index: 3;
+  position: relative;
+  display: block;
+  clear: both;
+}
+
+.contactbutton:hover {
+  background-color: rgb(76, 76, 76);
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgb(76, 76, 76);
+}
+.thanks{
+  font-size: 18px;
+  margin: 30px;
+  margin-top: 20px;
+  margin-bottom: 0px;
+  text-align: center;
+  color: black;
+}
+.chat{
+  font-size: 18px;
+  margin: 30px;
+  margin-top: 30px;
+  margin-bottom: 0px;
+  color: black;
+}
+.mails{
+  font-size: 18px;
+  margin: 30px;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  color: black;
+}
+.mails a{
+  text-decoration: none;
+  color: black;
+}
+.call{
+  font-size: 18px;
+  margin: 30px;
+  margin-top: 30px;
+  margin-bottom: 0px;
+  color: black;
+}
+.phone{
+  font-size: 14px;
+  margin: 30px;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  color: black;
+  text-decoration: none;
+}
+.media{
+  font-size: 18px;
+  margin: 30px;
+  margin-top: 30px;
+  margin-bottom: 0px;
+  color: black;
+}
+.apps{
+  height: 3vw;
+  width: 40%;
+  margin: 30px;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.apps img{
+  height: 3vw;
+}
+
+/* ===== RESPONSIVE MEDIA QUERIES ===== */
+
+/* Large tablets and small laptops */
+@media screen and (max-width: 1200px) {
+  .anurag {
+    font-size: 60px;
+    width: 95%;
+  }
+  .work {
+    font-size: 25px;
+    width: 80%;
+  }
+  .headline {
+    font-size: 50px;
+  }
+  .p {
+    font-size: 22px;
+  }
+  .container {
+    margin-left: 50px;
+    margin-right: 50px;
+  }
+  .front-box {
+    margin-left: 400px;
+    width: 50%;
+  }
+}
+
+/* Tablets and medium devices */
+@media screen and (max-width: 992px) {
+  nav ul {
+    width: 90%;
+  }
+  nav ul button {
+    width: 80px;
+    font-size: 14px;
+  }
+  .anurag {
+    font-size: 50px;
+    height: auto;
+    margin-top: 30px;
+  }
+  .work {
+    font-size: 22px;
+    width: 90%;
+  }
+  .main {
+    flex-direction: column;
+    height: auto;
+  }
+  .pic {
+    height: 40vw;
+    width: 40vw;
+    margin-top: 30px;
+  }
+  .bio {
+    width: 90%;
+    height: auto;
+    margin-top: 30px;
+  }
+  .headline {
+    font-size: 40px;
+    padding-left: 0;
+    text-align: center;
+  }
+  .p {
+    font-size: 20px;
+    padding-left: 0;
+    text-align: center;
+  }
+  .uiuxthinking, .programming, .webtech {
+    margin-left: 0;
+    justify-content: center;
+  }
+  .skillsbox {
+    flex-direction: column;
+    height: auto;
+  }
+  .skillsmain, .tools {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid green;
+    margin-top: 30px;
+    padding-top: 30px;
+  }
+  .container {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .back-box, .front-box {
+    position: relative;
+    margin: 0;
+    width: 100%;
+    height: auto;
+  }
+  .front-box {
+    margin-top: 20px;
+  }
+  .contactbutton {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+/* Mobile devices */
+@media screen and (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+  nav {
+    position: relative;
+    animation: none;
+  }
+  nav ul {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+  nav ul li {
+    margin: 5px 0;
+  }
+  nav ul button {
+    width: 100px;
+    margin-top: 10px;
+  }
+  #homepage {
+    height: auto;
+    padding: 20px;
+    padding-top: 100px;
+  }
+  .anurag {
+    font-size: 35px;
+    width: 100%;
+  }
+  .workbox {
+    flex-direction: column;
+    height: auto;
+  }
+  .work {
+    font-size: 18px;
+    width: 100%;
+    margin-top: 20px;
+  }
+  .icon {
+    width: 100%;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  #aboutmepage, #educationqualificationpage, #skillspage, #contactmepage {
+    height: auto;
+    padding: 20px;
+    padding-top: 100px;
+  }
+  .pic {
+    height: 60vw;
+    width: 60vw;
+  }
+  .pic img {
+    height: 60vw;
+    width: 60vw;
+  }
+  .headline {
+    font-size: 30px;
+  }
+  .p {
+    font-size: 18px;
+  }
+  .education b, .title, .contactme {
+    font-size: 35px;
+  }
+  .class10, .class12, .graduation, .postgraduation {
+    font-size: 20px;
+    width: 100%;
+  }
+  .about10class, .aboutclass12, .aboutgraduation, .aboutpostgraduation {
+    font-size: 16px;
+    width: 100%;
+  }
+  .class10box, .class12box, .graduationbox, .postgraduationbox {
+    flex-direction: column;
+    height: auto;
+    padding: 15px 0;
+  }
+  .softandhard {
+    font-size: 16px;
+  }
+  .softskills, .hardskills {
+    font-size: 20px;
+  }
+  .list {
+    font-size: 16px;
+  }
+  .designtools {
+    font-size: 35px;
+  }
+  .figmaandcanva, .editingtools {
+    width: 100%;
+    justify-content: space-around;
+  }
+  .container {
+    margin: 0;
+    padding: 10px;
+  }
+  .getintouch {
+    font-size: 50px;
+  }
+  .line {
+    font-size: 20px;
+  }
+  .name, .email, .message {
+    width: 80%;
+    margin-left: 10%;
+  }
+  .contactbutton {
+    width: 80%;
+    margin-left: 10%;
+  }
+}
+
+/* Small mobile devices */
+@media screen and (max-width: 480px) {
+  .anurag {
+    font-size: 28px;
+  }
+  .work {
+    font-size: 16px;
+  }
+  .headline {
+    font-size: 25px;
+  }
+  .p {
+    font-size: 16px;
+  }
+  .education b, .title, .contactme {
+    font-size: 28px;
+  }
+  .class10, .class12, .graduation, .postgraduation {
+    font-size: 18px;
+  }
+  .about10class, .aboutclass12, .aboutgraduation, .aboutpostgraduation {
+    font-size: 14px;
+  }
+  .softskills, .hardskills {
+    font-size: 18px;
+  }
+  .list {
+    font-size: 14px;
+  }
+  .designtools {
+    font-size: 28px;
+  }
+  .getintouch {
+    font-size: 35px;
+  }
+  .line {
+    font-size: 16px;
+  }
+  .name, .email, .message {
+    font-size: 14px;
+  }
+  .contactbutton {
+    font-size: 16px;
+  }
+}
+
+/* Extra small devices */
+@media screen and (max-width: 320px) {
+  .anurag {
+    font-size: 24px;
+  }
+  .work {
+    font-size: 14px;
+  }
+  .headline {
+    font-size: 22px;
+  }
+  .p {
+    font-size: 14px;
+  }
+  .education b, .title, .contactme {
+    font-size: 24px;
+  }
+  
+  /* Adjustments to prevent overlap */
+  .workbox {
+    flex-direction: column;
+    align-items: center;
+  }
+  .bio {
+    width: 90%;
+    margin: 0 auto;
+  }
+  .main {
+    flex-direction: column;
+    align-items: center;
+  }
+  .pic {
+    height: 50vw;
+    width: 50vw;
+  }
+  .contactbutton {
+    width: 80%;
+    margin-left: 10%;
+  }
+}
